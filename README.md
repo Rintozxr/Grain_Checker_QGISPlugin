@@ -1,4 +1,4 @@
-# Grain Checker — QGIS Plugin
+# Grain Checker (QGIS Plugin)
 
 **A lightweight research tool for testing the sensitivity of spatial relationships to aggregation scale (MAUP).**
 
@@ -14,7 +14,7 @@ In practice, spatial analysis often relies on a single predefined grid size with
 
 Grain Checker was developed to address a methodological question:
 
-> To what extent does an observed spatial relationship depend on the spatial grain at which it is measured?
+To what extent does an observed spatial relationship depend on the spatial grain at which it is measured?
 
 The plugin provides a rapid sensitivity diagnostic before downstream statistical modelling, helping researchers identify potentially scale-dependent spatial associations.
 
